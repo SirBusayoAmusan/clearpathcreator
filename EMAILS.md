@@ -1,7 +1,7 @@
 # Clearpath email sequence (systeme.io workflow: "Quiz lead to buyer sequence")
 
 Trigger: tag `quiz-lead` added (everyone who enters name + email at the end of the quiz).
-Site: https://clearpathcreator.vercel.app   Sender: Busayo
+Site: https://learn.clearpath.click   Sender: Busayo
 Rules used: real offers only, no fake deadlines or stock counts, no income promises, 30-day refund stated as on the site.
 
 ## Timing
@@ -18,7 +18,7 @@ Thanks for taking the quiz. You're on the list, and I'll send you one useful ema
 Here is the one thing to do first: pick a niche you could make 30 videos about without getting bored, and that people already pay to learn about. Most faceless channels stall because that choice was made at random.
 
 If you want the full path, the ebook walks through it in one sitting, and it costs $5:
-https://clearpathcreator.vercel.app/order.html?tier=ebook
+https://learn.clearpath.click/order.html?tier=ebook
 
 Reply to this email with your niche idea. I read every reply.
 
@@ -35,7 +35,7 @@ The most common mistake is not bad editing or a weak voice. It is choosing a top
 A good topic passes three checks: people search for it, it has money attached (ads, products, services), and you could produce 30 videos without running out of ideas.
 
 The ebook, "Nobody's Watching Yet", covers how to run those checks, how to set up the channel, and how monetisation actually works. It is $5, and the 30-day refund applies:
-https://clearpathcreator.vercel.app/order.html?tier=ebook
+https://learn.clearpath.click/order.html?tier=ebook
 
 Busayo
 
@@ -50,7 +50,7 @@ Some people learn best from a book. Others want to see it done on screen. That i
 The ebook gives you the playbook. The 8 video lessons show each step on screen: niche, channel setup, titles and thumbnails, scripting, production, uploading, and what to do with your first analytics. You get checklists and ready-made prompts with them.
 
 Ebook plus video course together is $25:
-https://clearpathcreator.vercel.app/order.html?tier=bundle
+https://learn.clearpath.click/order.html?tier=bundle
 
 Busayo
 
@@ -63,7 +63,7 @@ Hi #FIRSTNAME#,
 I want to be direct. I can't promise you views or income. Nobody honest can. Results depend on your topic, how many videos you publish, and how long you stick with it.
 
 What I can show you is my own channel analytics, which are on the site, shown as they are:
-https://clearpathcreator.vercel.app
+https://learn.clearpath.click
 
 What you get from me is a clear system, so you aren't guessing. If it isn't useful, ask for your money back within 30 days.
 
@@ -83,7 +83,7 @@ These are the four things people tell me before they start:
 4. "What if it doesn't work for me?" You have 30 days to ask for a full refund.
 
 Start with the ebook ($5) or the ebook plus video course ($25):
-https://clearpathcreator.vercel.app/#pricing
+https://learn.clearpath.click/#pricing
 
 Busayo
 
@@ -96,7 +96,7 @@ Hi #FIRSTNAME#,
 There is a fourth option for people who want more than lessons: the $200 tier. You get the ebook, the video course and access to the private group, where you can post your channel, your titles and your thumbnails and get feedback.
 
 I charge more for this because someone reads and answers what you post. If you'd rather work through it alone, the $25 bundle is the better fit. Pick the one that matches how you work:
-https://clearpathcreator.vercel.app/order.html?tier=vip
+https://learn.clearpath.click/order.html?tier=vip
 
 Busayo
 
@@ -113,7 +113,7 @@ This is the last email in this series. There is no countdown and no fake deadlin
 - Video course only: $35
 - Ebook, video course and group access: $200
 
-All with a 30-day refund: https://clearpathcreator.vercel.app/#pricing
+All with a 30-day refund: https://learn.clearpath.click/#pricing
 
 If you've decided it's not for you right now, that's fine. Reply with your biggest question, and I'll answer it.
 
