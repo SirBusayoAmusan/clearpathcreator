@@ -9,5 +9,5 @@ module.exports = async (req, res) => {
     const id = await L.upsertContact(b.email.trim().toLowerCase(), String(b.name || '').slice(0, 60));
     await L.addTags(id, [process.env.QUIZ_TAG || 'quiz-lead']);  // free plan: one tag for everyone who submits name + email
     return L.json(res, 200, { ok: true });
-  } catch (e) { console.error(e.message); return L.json(res, 502, { error: 'Could not save your details. Please try again.', detail: String(e.message).slice(0, 300) }); }
+  } catch (e) { console.error(e.message); return L.json(res, 502, { error: 'Could not save your details. Please try again.'}); }
 };
