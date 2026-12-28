@@ -5,8 +5,7 @@ module.exports = async (req, res) => {
   const b = await L.readJson(req), tier = b.tier, gw = b.gateway, price = L.PRICES[tier];
   if (!price || !['whop', 'paystack'].includes(gw) || !L.okEmail(b.email)) return L.json(res, 400, { error: 'Check your details and try again.' });
   const email = b.email.trim().toLowerCase(), name = String(b.name || '').slice(0, 60);
-  // 1) tag the contact as "checkout started" so abandoned-checkout emails can run (best effort)
-  try { if (process.env.SYSTEME_API_KEY) { const id = await L.upsertContact(email, name); await L.addTags(id, ['checkout-started', 'checkout-' + tier]); } } catch (e) { console.error(e.message); }
+  // contact is already created at the quiz; nothing to tag on the free plan
   try {
     if (gw === 'whop') {
       const base = process.env['WHOP_URL_' + tier.toUpperCase()];

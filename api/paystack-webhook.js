@@ -7,7 +7,7 @@ module.exports = async (req, res) => {
   let ev = {}; try { ev = JSON.parse(raw.toString()); } catch {}
   if (ev.event === 'charge.success') {
     const tier = ev.data && ev.data.metadata && ev.data.metadata.tier, email = ev.data && ev.data.customer && ev.data.customer.email, own = L.OWNS[tier];
-    if (own && email) { try { const id = await L.upsertContact(email.toLowerCase(), ev.data.metadata.name || ''); await L.addTags(id, ['customer', 'bought-' + own, 'paid-paystack']); if (own !== 'ebook') await L.enroll(id); } catch (e) { console.error(e.message); return L.json(res, 500, { error: 'retry' }); } }
+    if (own && email) { try { const id = await L.upsertContact(email.toLowerCase(), ev.data.metadata.name || ''); if (own !== 'ebook') await L.enroll(id); } catch (e) { console.error(e.message); return L.json(res, 500, { error: 'retry' }); } }
   }
   return L.json(res, 200, { ok: true });
 };
