@@ -27,6 +27,10 @@ if(fine&&!reduce){
 }
 /* ---------- nav ---------- */
 var nav=$('.nav'),lastY=0;
+/* ---------- word split (kinetic type) ---------- */
+(function(){function sp(node,c){[].slice.call(node.childNodes).forEach(function(n){if(n.nodeType===3){var f=d.createDocumentFragment();n.nodeValue.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(d.createTextNode(' '));return}var s=d.createElement('span');s.className='kw';s.style.setProperty('--w',c.i++);s.textContent=p;f.appendChild(s)});node.replaceChild(f,n)}else if(n.nodeType===1&&n.tagName!=='BR')sp(n,c)})}
+$$('.h2,.hh').forEach(function(hd){var c={i:0};$$('.mask>span,.ln>span',hd).forEach(function(el){sp(el,c)})});
+requestAnimationFrame(function(){$$('.hh').forEach(function(x){x.classList.add('go')})})})();
 /* ---------- reveal ---------- */
 var io='IntersectionObserver' in w?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14,rootMargin:'0px 0px -6% 0px'}):null;
 $$('.rv,.mask').forEach(function(el){io?io.observe(el):el.classList.add('in')});
