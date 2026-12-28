@@ -20,7 +20,7 @@ module.exports = async (req, res) => {
     const r = await fetch('https://api.paystack.co/transaction/initialize', { method: 'POST', headers: { Authorization: 'Bearer ' + secret, 'content-type': 'application/json' },
       body: JSON.stringify({ email, amount: Math.round(unit * 100), currency: cur, callback_url: L.site() + '/' + L.NEXT[tier], metadata: { tier, name } }) });
     const j = await r.json();
-    if (!j.status) return L.json(res, 502, { error: 'Paystack could not start this payment.' });
+    if (!j.status) { console.error('paystack init failed:', j.message); return L.json(res, 502, { error: 'Paystack could not start this payment.', detail: String(j.message || '').slice(0, 200) }); }
     return L.json(res, 200, { url: j.data.authorization_url });
   } catch (e) { console.error(e.message); return L.json(res, 502, { error: 'Could not open checkout. Please try again.' }); }
 };
