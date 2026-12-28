@@ -47,6 +47,7 @@ function onScroll(){var y=w.scrollY,vh=w.innerHeight,H=d.documentElement.scrollH
  if(!reduce)px.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;var s=+el.getAttribute('data-px'),m=(r.top+r.height/2-vh/2);el.style.transform='translate3d(0,'+(m*s*-1).toFixed(1)+'px,0)'+(el.getAttribute('data-rot')?' rotate('+(m*.01*+el.getAttribute('data-rot')).toFixed(2)+'deg)':'')});
  if(tr&&H>0){var p=Math.min(1,y/H);tr.parentNode.style.setProperty('--w',(p*100).toFixed(2)+'%');tr.style.width=(p*100).toFixed(2)+'%';var sec=Math.round(p*(secs.length?1:0)*600);if(tc)tc.textContent='00:'+('0'+Math.floor(p*59)).slice(-2)+':'+('0'+Math.floor((p*59*100)%100)).slice(-2);
   var name='';secs.forEach(function(s){if(s.getBoundingClientRect().top<vh*.5)name=s.getAttribute('data-sec')});if(tn)tn.textContent=name}
+ if(bars){var by=vh-18,on=false;$$('.dk').forEach(function(e){var r=e.getBoundingClientRect();if(r.top<=by&&r.bottom>=by)on=true});bars.classList.toggle('ondk',on)}
  ticking=false}
 w.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
 /* ---------- hero mouse parallax ---------- */

@@ -2,7 +2,7 @@
 
 Trigger: tag `quiz-lead` added (everyone who enters name + email at the end of the quiz).
 Site: https://learn.clearpath.click   Sender: Busayo
-Rules used: real offers only, no fake deadlines or stock counts, no income promises, 30-day refund stated as on the site.
+Rules used: real offers only, no fake deadlines or stock counts, no income promises, 60-day work-with-you guarantee as stated on the site.
 
 ## Timing
 E1 immediately > wait 1 day > E2 > wait 1 day > E3 > wait 2 days > E4 > wait 2 days > E5 > wait 2 days > E6 > wait 2 days > E7
@@ -34,7 +34,7 @@ The most common mistake is not bad editing or a weak voice. It is choosing a top
 
 A good topic passes three checks: people search for it, it has money attached (ads, products, services), and you could produce 30 videos without running out of ideas.
 
-The ebook, "Nobody's Watching Yet", covers how to run those checks, how to set up the channel, and how monetisation actually works. It comes in the $25 Starter Bundle with the 8 video lessons, prompts and checklists, and the 30-day refund applies:
+The ebook, "Nobody's Watching Yet", covers how to run those checks, how to set up the channel, and how monetisation actually works. It comes in the $25 Starter Bundle with the 8 video lessons, prompts and checklists, and the 60-day work-with-you guarantee applies:
 https://learn.clearpath.click/order.html?tier=bundle
 
 Busayo
@@ -65,7 +65,7 @@ I want to be direct. I can't promise you views or income. Nobody honest can. Res
 What I can show you is my own channel analytics, which are on the site, shown as they are:
 https://learn.clearpath.click
 
-What you get from me is a clear system, so you aren't guessing. If it isn't useful, ask for your money back within 30 days.
+What you get from me is a clear system, so you aren't guessing. Follow it for 60 days. If you still haven't published your first 5 videos, send me your work and I'll help you for free for 90 more days. If you're still stuck after that, I'll refund you.
 
 Busayo
 
@@ -80,7 +80,7 @@ These are the four things people tell me before they start:
 "I don't want to be on camera." You don't need to be. This is a faceless channel.
 "I don't have a good voice." There are workable options, and the course covers them.
 "I don't have much time." The 8 lessons are short, and you can do one per sitting.
-"What if it doesn't work for me?" You have 30 days to ask for a full refund.
+"What if it doesn't work for me?" Follow the lessons for 60 days. If you haven't published your first 5 videos, I work with you free for 90 more days, then refund you if you're still stuck.
 
 Start with the Starter Bundle: the ebook, video course, prompts and checklists for $25:
 https://learn.clearpath.click/order.html?tier=bundle
@@ -111,7 +111,7 @@ This is the last email in this series. There is no countdown and no fake deadlin
 Starter Bundle (ebook, video course, prompts, checklists): $25
 Starter Bundle plus group access: $200 (offered after you buy the bundle)
 
-Both with a 30-day refund: https://learn.clearpath.click/order.html?tier=bundle
+Both come with the 60-day work-with-you guarantee: https://learn.clearpath.click/order.html?tier=bundle
 
 If you've decided it's not for you right now, that's fine. Reply with your biggest question, and I'll answer it.
 

@@ -419,3 +419,12 @@ body.nojs .kw{opacity:1;transform:none}
 @media(max-width:620px){.hero h1{font-size:clamp(48px,17vw,70px)}}
 
 .price .grid.one{grid-template-columns:minmax(0,540px);justify-content:center}
+
+.tier ul.stack{margin:18px 0 6px;padding:0;list-style:none}.tier ul.stack li{display:block;padding:11px 0 11px 22px;position:relative;border-top:1px solid rgba(244,238,226,.14);color:#D8CBB5}.tier ul.stack li:first-child{border-top:0}.tier ul.stack li:before{top:19px}
+.tier ul.stack b{display:block;color:#F4EEE2;font:700 15px/1.3 var(--disp)}.tier ul.stack span{display:block;font-size:14.5px;line-height:1.45;margin-top:2px}
+.gbox{margin:16px 0 22px;padding:16px 18px;border:2px dashed var(--ember);border-radius:6px;background:rgba(255,90,31,.09);color:#F4EEE2}.gbox b{display:block;font:800 15px/1.3 var(--disp);color:var(--ember);margin-bottom:6px}.gbox span{display:block;font-size:14.5px;line-height:1.5;color:#D8CBB5}
+.seal small{line-height:1.25}
+/* readable text over dark bands and during page transitions */
+.curtain em{color:#F4EEE2;text-shadow:0 2px 0 rgba(21,10,5,.5)}
+.tline{transition:color .25s}.tline.ondk{background:linear-gradient(to top,rgba(23,13,8,.96),rgba(23,13,8,0))}.tline.ondk .tc,.tline.ondk .tn{color:#F4EEE2}.tline.ondk .tr{background:rgba(244,238,226,.22)}
+.tier ul.stack li:before{position:absolute;left:0;top:19px}
