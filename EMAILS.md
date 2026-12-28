@@ -17,8 +17,8 @@ Thanks for taking the quiz. You're on the list, and I'll send you one useful ema
 
 Here is the one thing to do first: pick a niche you could make 30 videos about without getting bored, and that people already pay to learn about. Most faceless channels stall because that choice was made at random.
 
-If you want the full path, the ebook walks through it in one sitting, and it costs $5:
-https://learn.clearpath.click/order.html?tier=ebook
+If you want the full path, the Starter Bundle has the ebook, the 8 video lessons, prompts and checklists for $25:
+https://learn.clearpath.click/order.html?tier=bundle
 
 Reply to this email with your niche idea. I read every reply.
 
@@ -34,8 +34,8 @@ The most common mistake is not bad editing or a weak voice. It is choosing a top
 
 A good topic passes three checks: people search for it, it has money attached (ads, products, services), and you could produce 30 videos without running out of ideas.
 
-The ebook, "Nobody's Watching Yet", covers how to run those checks, how to set up the channel, and how monetisation actually works. It is $5, and the 30-day refund applies:
-https://learn.clearpath.click/order.html?tier=ebook
+The ebook, "Nobody's Watching Yet", covers how to run those checks, how to set up the channel, and how monetisation actually works. It comes in the $25 Starter Bundle with the 8 video lessons, prompts and checklists, and the 30-day refund applies:
+https://learn.clearpath.click/order.html?tier=bundle
 
 Busayo
 
@@ -49,7 +49,7 @@ Some people learn best from a book. Others want to see it done on screen. That i
 
 The ebook gives you the playbook. The 8 video lessons show each step on screen: niche, channel setup, titles and thumbnails, scripting, production, uploading, and what to do with your first analytics. You get checklists and ready-made prompts with them.
 
-Ebook plus video course together is $25:
+The Faceless YouTube Starter Bundle is $25. It has the ebook, the 8 video lessons, prompts and checklists, plus a first video action plan:
 https://learn.clearpath.click/order.html?tier=bundle
 
 Busayo
@@ -77,13 +77,13 @@ Hi #FIRSTNAME#,
 
 These are the four things people tell me before they start:
 
-1. "I don't want to be on camera." You don't need to be. This is a faceless channel.
-2. "I don't have a good voice." There are workable options, and the course covers them.
-3. "I don't have much time." The 8 lessons are short, and you can do one per sitting.
-4. "What if it doesn't work for me?" You have 30 days to ask for a full refund.
+"I don't want to be on camera." You don't need to be. This is a faceless channel.
+"I don't have a good voice." There are workable options, and the course covers them.
+"I don't have much time." The 8 lessons are short, and you can do one per sitting.
+"What if it doesn't work for me?" You have 30 days to ask for a full refund.
 
-Start with the ebook ($5) or the ebook plus video course ($25):
-https://learn.clearpath.click/#pricing
+Start with the Starter Bundle: the ebook, video course, prompts and checklists for $25:
+https://learn.clearpath.click/order.html?tier=bundle
 
 Busayo
 
@@ -93,7 +93,7 @@ Preview: The $200 option, explained
 
 Hi #FIRSTNAME#,
 
-There is a fourth option for people who want more than lessons: the $200 tier. You get the ebook, the video course and access to the private group, where you can post your channel, your titles and your thumbnails and get feedback.
+There is a second option for people who want more than lessons: the $200 tier. You get the ebook, the video course and access to the private group, where you can post your channel, your titles and your thumbnails and get feedback.
 
 I charge more for this because someone reads and answers what you post. If you'd rather work through it alone, the $25 bundle is the better fit. Pick the one that matches how you work:
 https://learn.clearpath.click/order.html?tier=vip
@@ -108,12 +108,10 @@ Hi #FIRSTNAME#,
 
 This is the last email in this series. There is no countdown and no fake deadline. The offers stay as they are.
 
-- Ebook: $5
-- Ebook plus video course: $25
-- Video course only: $35
-- Ebook, video course and group access: $200
+Starter Bundle (ebook, video course, prompts, checklists): $25
+Starter Bundle plus group access: $200 (offered after you buy the bundle)
 
-All with a 30-day refund: https://learn.clearpath.click/#pricing
+Both with a 30-day refund: https://learn.clearpath.click/order.html?tier=bundle
 
 If you've decided it's not for you right now, that's fine. Reply with your biggest question, and I'll answer it.
 

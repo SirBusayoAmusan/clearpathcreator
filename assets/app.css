@@ -417,3 +417,5 @@ body.nojs .kw{opacity:1;transform:none}
 .hero .stage.collage{height:auto;min-height:0}.hero .wrap{align-items:center}.hl.bx{background-size:0% 84%;}.mask.in .hl.bx,.hh.go .hl.bx,.rv.in .hl.bx{background-size:100% 84%}.hero .hl.bx{line-height:.9}
 .stkw{bottom:-9%;left:-11%}
 @media(max-width:620px){.hero h1{font-size:clamp(48px,17vw,70px)}}
+
+.price .grid.one{grid-template-columns:minmax(0,540px);justify-content:center}
