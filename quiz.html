@@ -42,4 +42,4 @@ document.getElementById('f').addEventListener('submit',function(e){e.preventDefa
  CPstore('lead',lead);CPstore('res',{r:r,s:block,a:A.ai,b:A.budget,g:A.gear,t:A.time});
  var done=false;function next(){if(done)return;done=true;CPgo('result.html?r='+r+'&s='+block+'&a='+A.ai+'&b='+A.budget+'&g='+A.gear+'&t='+A.time,'Your result')}
  CPapi('/subscribe',lead).then(next,next);setTimeout(next,3500)});
-show(true)})();</script></body></html>
+show(true)})();</script><script defer src="/_vercel/insights/script.js"></script></body></html>
