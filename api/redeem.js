@@ -10,8 +10,8 @@ module.exports = async (req, res) => {
   if (!same(String(b.code || '').trim().toLowerCase(), want.trim().toLowerCase())) return L.json(res, 400, { error: 'That code did not work.' });
   try {
     const id = await L.upsertContact(b.email.trim().toLowerCase(), String(b.name || '').slice(0, 60));
-    if (L.OWNS[tier] !== 'ebook') await L.enroll(id);
+    let en = null; if (L.OWNS[tier] !== 'ebook') en = await L.enroll(id);
     await L.addTags(id, ['test-code']);
-    return L.json(res, 200, { ok: true, next: L.NEXT[tier] });
+    return L.json(res, 200, { ok: true, next: L.NEXT[tier], enroll: en });
   } catch (e) { console.error('redeem failed', e.message); return L.json(res, 502, { error: 'Could not unlock access. Please try again.' }); }
 };

@@ -39,6 +39,10 @@ async function upsertContact(email, name, extra) {
   }
 }
 async function addTags(contactId, names) { for (const n of names) { try { await sys('/contacts/' + contactId + '/tags', 'POST', { tagId: await tagId(n) }); } catch (e) { console.error('tag fail', n, e.message); } } }
-async function enroll(contactId) { const c = process.env.SYSTEME_COURSE_ID; if (!c) return; try { await sys('/school/courses/' + c + '/enrollments', 'POST', { contactId }); } catch (e) { console.error('enroll fail', e.message); } }
+async function enroll(contactId) {
+  const c = process.env.SYSTEME_COURSE_ID; if (!c) return { ok: false, error: 'SYSTEME_COURSE_ID not set' };
+  try { await sys('/school/courses/' + c + '/enrollments', 'POST', { contactId }); return { ok: true }; }
+  catch (e) { console.error('enroll fail', e.message); return { ok: false, error: e.message }; }
+}
 const site = () => (process.env.SITE_URL || '').replace(/\/$/, '');
 module.exports = { PRICES, NEXT, OWNS, json, readRaw, readJson, okEmail, sys, upsertContact, addTags, enroll, site, crypto };
