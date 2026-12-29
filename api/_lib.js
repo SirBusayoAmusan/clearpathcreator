@@ -2,11 +2,11 @@
 const crypto = require('crypto');
 const SYS = 'https://api.systeme.io/api';
 
-const PRICES = { ebook: 5, bundle: 25, vip: 200, up_bundle: 20, up_vip: 175 };
+const PRICES = { ebook: 5, bundle: 25, vip: 200, up_bundle: 20, up_vip: 175, test: 0.08 };
 // where to send the buyer after paying (Paystack callback; set the same URLs on your Whop plans)
-const NEXT = { ebook: 'upsell.html?from=ebook', bundle: 'upsell.html?from=bundle', vip: 'thanks.html?tier=vip', up_bundle: 'upsell.html?from=bundle', up_vip: 'thanks.html?tier=vip' };
+const NEXT = { ebook: 'upsell.html?from=ebook', bundle: 'upsell.html?from=bundle', vip: 'thanks.html?tier=vip', up_bundle: 'upsell.html?from=bundle', up_vip: 'thanks.html?tier=vip', test: 'thanks.html?tier=bundle' };
 // what a payment unlocks (tag suffix used for automations: bought-<value>)
-const OWNS = { ebook: 'ebook', bundle: 'bundle', vip: 'vip', up_bundle: 'bundle', up_vip: 'vip' };
+const OWNS = { ebook: 'ebook', bundle: 'bundle', vip: 'vip', up_bundle: 'bundle', up_vip: 'vip', test: 'bundle' };
 
 const json = (res, code, obj) => { res.statusCode = code; res.setHeader('content-type', 'application/json'); res.setHeader('cache-control', 'no-store'); res.end(JSON.stringify(obj)); };
 const readRaw = (req) => new Promise((ok, no) => { const c = []; req.on('data', (d) => c.push(d)); req.on('end', () => ok(Buffer.concat(c))); req.on('error', no); });

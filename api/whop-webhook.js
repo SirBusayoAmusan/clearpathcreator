@@ -16,7 +16,7 @@ module.exports = async (req, res) => {
   if (/payment[._]succeeded|membership[._]went[._]valid/.test(ev.type || ev.action || '')) {
     const { email, plan } = pick(ev.data || {}); let map = {}; try { map = JSON.parse(process.env.WHOP_PLAN_MAP || '{}'); } catch {}
     const own = L.OWNS[map[plan]];
-    if (own && email) { try { const id = await L.upsertContact(email.toLowerCase(), ''); if (own !== 'ebook') await L.enroll(id); } catch (e) { console.error(e.message); return L.json(res, 500, { error: 'retry' }); } }
+    if (own && email) { try { const id = await L.upsertContact(email.toLowerCase(), ''); if (own !== 'ebook') await L.enroll(id); if (map[plan] === 'test') await L.addTags(id, ['test-purchase']); } catch (e) { console.error(e.message); return L.json(res, 500, { error: 'retry' }); } }
   }
   return L.json(res, 200, { ok: true });
 };
